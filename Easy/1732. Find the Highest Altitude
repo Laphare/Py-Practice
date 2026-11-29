@@ -1,0 +1,9 @@
+class Solution:
+    def largestAltitude(self, gain: list[int]) -> int:
+        alti = 0
+        t_save = 0
+        for num in gain:
+            alti += num
+            if alti > t_save:
+                t_save = alti
+        return t_save
