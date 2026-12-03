@@ -1,0 +1,8 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        a = {}
+        for l in s:
+            a[l] = a.get(l,0) +1
+        for l2 in t:
+            a[l2] = a.get(l2,0) - 1
+        return len(s) == len(t) and set(a.values())== {0}
