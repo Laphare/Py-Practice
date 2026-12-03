@@ -1,0 +1,5 @@
+class Solution:
+    def wordPattern(self, pattern: str, s: str) -> bool:
+
+        st = s.split()
+        return len(set(zip(pattern,st))) == len(set(st)) and len(set(st)) == len(set(pattern)) and len(st) == len(pattern)
