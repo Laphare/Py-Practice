@@ -1,0 +1,9 @@
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        s={}
+        for i,n in enumerate(nums):
+            x = target - n
+            if x in s:
+                return [i,s[x]]
+            s[n]=i
+        return []
